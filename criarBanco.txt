@@ -1,0 +1,31 @@
+create database autores_bd
+use autores_bd
+
+create table Autor (
+	ID_Autor BIGINT primary key auto_increment,
+    nome varchar(255),
+    nacionalidade varchar(255),
+    qtdObras int
+);
+
+INSERT INTO Autor (nome, nacionalidade, qtdObras) VALUES
+('Machado de Assis', 'Brasileira', 15),
+('Jane Austen', 'Inglesa', 6),
+('Gabriel García Márquez', 'Colombiana', 8),
+('Clarice Lispector', 'Brasileira', 9),
+('George Orwell', 'Britânica', 6),
+('Haruki Murakami', 'Japonesa', 14),
+('Agatha Christie', 'Britânica', 75),
+('Jorge Luis Borges', 'Argentina', 12),
+('Toni Morrison', 'Norte-americana', 11),
+('Chimamanda Ngozi Adichie', 'Nigeriana', 7),
+('J.R.R. Tolkien', 'Britânica', 4),
+('Virginia Woolf', 'Britânica', 9),
+('Érico Veríssimo', 'Brasileira', 20),
+('Isabel Allende', 'Chilena', 25),
+('Franz Kafka', 'Tcheca', 3),
+('José Saramago', 'Portuguesa', 18),
+('Stephen King', 'Norte-americana', 65),
+('Mia Couto', 'Moçambicana', 14),
+('Fernando Pessoa', 'Portuguesa', 5),
+('Elena Ferrante', 'Italiana', 8);
